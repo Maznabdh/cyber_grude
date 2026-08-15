@@ -1,0 +1,6 @@
+{
+  "name": "CyberGuard",
+  "description": "مساعد الذكاء الاصطناعي والأمن السيبراني - فحص الروابط، تحليل التصيد، فحص الملفات، استخراج EXIF، قوة كلمات المرور والتقارير.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
